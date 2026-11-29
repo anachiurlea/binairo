@@ -179,7 +179,11 @@ int IdentifyCell(const unsigned char* cell, int c_width, int c_height, double th
     }
 
     // neither digit found: treat as empty
-    *percent = EmptyPercent(cell, c_width, c_height);
+    double empty = EmptyPercent(cell, c_width, c_height);
+    // warning that it doesn't meet threshold, code still continues as empty
+    if (empty < thr_empty)
+    printf("Warning: cell is neither empty, 0 nor 1 (reported as empty)\n");
+    *percent = empty;
     return -1;
 }
 
