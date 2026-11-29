@@ -15,14 +15,12 @@
 #define MIN_DIM 10
 #define MAX_DIM 100
 
-// exit codes (LabVIEW can read them)
+// exit codes 
 #define ERR_USAGE    1
 #define ERR_FILE     2
 #define ERR_DIMS     3
 #define ERR_PIXELS   4
 #define ERR_OUTPUT   5
-
-
 
 
 // read cell dimensions from binary file
@@ -47,7 +45,6 @@ int ReadCellSize(const char* filename, FILE** file, uint32_t* width, uint32_t* h
         *file = NULL;
         return ERR_FILE;
     }
-
 
     // bounds validation
     if (*width < MIN_DIM || *height > MAX_DIM || *height < MIN_DIM || *width > MAX_DIM || *width < DIGIT_SIZE || *height < DIGIT_SIZE) {
@@ -99,9 +96,7 @@ int ReadPixel(FILE* file, unsigned char** cell, uint32_t width, uint32_t height)
         }
     }
 
-
     return 0;
-
 }
 
 // get bit from single-bit bitmap array
