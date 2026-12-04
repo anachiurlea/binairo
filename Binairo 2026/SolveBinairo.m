@@ -54,13 +54,13 @@ while changed  % when the grid is changed, it means we can continue, but
                 ok0 = CheckValidMove(grid, j, k, 0, n);
                 ok1 = CheckValidMove(grid, j, k, 1, n);
 
-                if ~ok0 && ~ok1
+                if ~ok0 && ~ok1 % if neither value is valid, no solution
                     ok = false;
                     return;
-                elseif ok0 && ~ok1
+                elseif ok0 && ~ok1  % if one value is valid, place that value in that cell
                     grid(j, k) = 0;
                     changed = true;
-                elseif ~ok0 && ok1
+                elseif ~ok0 && ok1 
                     grid(j, k) = 1;
                     changed = true;
                 end
@@ -80,12 +80,14 @@ end
 
 function ok = CheckVectorOk(vector, n)
 ok = true;
+%Check that there are no three consecutive identical digits
 for idx = 1:n-2
     if vector(idx) == vector(idx+1) && vector(idx+1) == vector(idx+2)
         ok = false;
         break;
     end
 end
+% check that neither digit appears more than n/2 times
 if length(find(vector == 0)) > n/2 || length(find(vector == 1)) > n/2
     ok = false;
 end
