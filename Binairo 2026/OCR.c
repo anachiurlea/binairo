@@ -217,7 +217,7 @@ int main(int argc, const char* argv[]) {
     double thr0 = atof(argv[3]);
     double thr1 = atof(argv[4]);
     // error handle incorrect thresholds
-    if (thr_empty < 0 || thr_empty > 100 || thr0 < 0 || thr0 > 100 || thr1 < 0 || thr1 > 100) {
+    if (thr_empty < 1 || thr_empty > 99 || thr0 < 1 || thr0 > 99 || thr1 < 1 || thr1 > 99) {
         printf("Error: thresholds must be between 0 and 100\n");
         return ERR_USAGE;
     }
