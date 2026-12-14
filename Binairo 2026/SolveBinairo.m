@@ -1,3 +1,5 @@
+%Authors: Amish Sharma, Ana Chiurlea, Ela Sutcu, Thomas Haechler
+
 function [grid, valid] = SolveBinairo(grid)
 n = size(grid, 1);
 
