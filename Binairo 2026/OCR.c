@@ -8,6 +8,8 @@
 #include "Cell_0.h"
 #include "FontRasterized_0_1.h"
 
+//Authors: Amish Sharma, Ana Chiurlea, Ela Sutcu, Thomas Haechler
+
 // Output: CellValue.txt (same folder as Cell.bin), line format:  d:'0', 93.0761%
 
 //predefined constants:
