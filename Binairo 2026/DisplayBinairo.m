@@ -1,3 +1,5 @@
+% Authors: Amish Sharma, Ana Chiurlea, Ela Sutcu, Thomas Haechler
+
 function DisplayBinairo(Original, Solution, file, feasible)
     N = size(Original,1);
     % create a new figure
