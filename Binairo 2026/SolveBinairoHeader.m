@@ -1,3 +1,5 @@
+% Authors: Amish Sharma, Ana Chiurlea, Ela Sutcu, Thomas Haechler
+%
 % SolveBinaro  solve a Binairo/Binoxxo/BinarySudoku/Takuzu/etc.
 %
 %   [SOLUTION, SOLVED] = SolveBinaro(PUZZLE) solve a Binairo PUZZLE reccursively
